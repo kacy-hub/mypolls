@@ -1,0 +1,22 @@
+Présentation PowerPoint - template (copier-coller dans PowerPoint)
+
+Slide 1 - Page de garde
+- Nom, matricule, groupe, titre du projet: PollsByClaude
+
+Slide 2 - Objectif du projet
+- Brève description: création et vote sur sondages (Servlet + JSP + Tomcat)
+
+Slide 3 - Technologies utilisées
+- Java Servlets, JSP, HTML/CSS, Tomcat, stockage en mémoire (HashMap)
+
+Slide 4 - Architecture (MVC)
+- Diagramme simple: JSP (view) -> Servlet (controller) -> PollRepository (model)
+
+Slide 5 - Démonstration
+- Captures d'écran ou liens vers la démo en direct
+
+Slide 6 - Explication du code
+- Principales classes: Poll, Option, PollRepository, HomeServlet, CreateServlet, VoteServlet, ResultsServlet, DeleteServlet
+
+Slide 7 - Difficultés rencontrées et solutions
+Slide 8 - Améliorations possibles
